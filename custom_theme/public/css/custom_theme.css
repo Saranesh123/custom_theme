@@ -1,0 +1,13 @@
+[data-theme="red"] {
+    --primary: #ff0000;
+    --secondary: #ff5555;
+    --background-color: #ffe6e6;
+    --text-color: #550000;
+}
+
+[data-theme="blue"] {
+    --primary: #0000ff;
+    --secondary: #5555ff;
+    --background-color: #e6e6ff;
+    --text-color: #000055;
+}

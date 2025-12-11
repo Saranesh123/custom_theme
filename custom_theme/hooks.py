@@ -1,7 +1,7 @@
 app_name = "custom_theme"
 app_title = "Custom Theme"
 app_publisher = "Lean"
-app_description = "Custom Theme"
+app_description = "Theme for Desk"
 app_email = "leanonuserp@gmail.com"
 app_license = "mit"
 
@@ -27,7 +27,8 @@ app_license = "mit"
 # include js, css files in header of desk.html
 # app_include_css = "/assets/custom_theme/css/custom_theme.css"
 # app_include_js = "/assets/custom_theme/js/custom_theme.js"
-
+app_include_css = "/assets/custom_theme/css/custom_theme.bundle.css"
+app_include_js = "/assets/custom_theme/js/theme_switcher.js"
 # include js, css files in header of web template
 # web_include_css = "/assets/custom_theme/css/custom_theme.css"
 # web_include_js = "/assets/custom_theme/js/custom_theme.js"
@@ -184,7 +185,9 @@ app_license = "mit"
 # override_doctype_dashboards = {
 # 	"Task": "custom_theme.task.get_dashboard_data"
 # }
-
+override_whitelisted_methods = {
+	"frappe.core.doctype.user.user.switch_theme": "custom_theme.override.switch_theme"
+}
 # exempt linked doctypes from being automatically cancelled
 #
 # auto_cancel_exempted_doctypes = ["Auto Repeat"]
